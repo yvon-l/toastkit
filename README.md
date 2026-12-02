@@ -8,7 +8,7 @@ A browser extension for Chrome and Firefox that resets one site without touching
 
 I built it because I kept needing a clean slate on one domain while testing, and clearing everything meant signing back in to everything else. ToastKit clears the site you're on and leaves every other tab and login alone.
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/toastkit/elejhggeniacnbiaefebpehiepmbokam) · [What it stores](https://kimberly-wood.com/privacy/#browser-extensions)
+[Chrome Web Store](https://chromewebstore.google.com/detail/toastkit/elejhggeniacnbiaefebpehiepmbokam) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/toastkit/) · [What it stores](https://kimberly-wood.com/privacy/#browser-extensions)
 
 ## How it works
 
